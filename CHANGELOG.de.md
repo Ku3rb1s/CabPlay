@@ -4,6 +4,12 @@
 
 Alle Versionen von CabPlay (bis 1.12: ETS2 CarPlay). Die aktuelle Version gibt es unter [Releases](../../releases/latest).
 
+## 1.23.2 (29.11.2026)
+
+- **Kein Absturz mehr bei YouTube im Browser**: Mit eingeschaltetem Werbeblocker konnte CabPlay nach wenigen Sekunden auf YouTube abstürzen. Die Skripte des Werbeblockers gehen jetzt gezielt und abgesichert in die Seite.
+- **Namen aus Mods zuverlässiger**: CabPlay sieht während der Fahrt regelmäßig nach, ob sich deine Mods geändert haben – auch wenn das Spiel die Mod-Liste erst nach der Profilwahl meldet. Geänderte Dateien in entpackten Mods werden erkannt, sehr große Spielprotokolle bremsen nicht mehr.
+- **Fehler behoben**: Die Knöpfe „Zurück“ und „Mehr …“ im Kartenmenü springen beim Antippen nicht mehr weg. Glasknöpfe wölben sich im PC-Fenster genauso vor wie im Truck. „Positionen zurücksetzen“ setzt auch Ankunft und Kompass zurück.
+
 ## 1.23.1 (28.11.2026)
 
 - **Keine Hänger mehr mit großen Mods**: CabPlay liest Firmen- und Städtenamen aus deinen Mods jetzt im Hintergrund. Bei großen Mods stand das Fenster vorher minutenlang auf „Keine Rückmeldung“ – auch nach jedem Speichern einer Einstellung. Gelesen wird nur noch, wenn sich deine Mods ändern, und deutlich schneller.

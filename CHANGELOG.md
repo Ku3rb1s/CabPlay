@@ -4,6 +4,12 @@ English · [Deutsch](CHANGELOG.de.md)
 
 All versions of CabPlay (up to 1.12: ETS2 CarPlay). Get the current version from [Releases](../../releases/latest).
 
+## 1.23.2 (2026-11-29)
+
+- **No more crash with YouTube in the browser**: with the ad blocker on, CabPlay could crash after a few seconds on YouTube. The ad blocker's scripts now go into the page in a targeted, safe way.
+- **Names from mods more reliable**: while you drive, CabPlay regularly checks whether your mods have changed – even if the game only reports the mod list after you pick a profile. Changed files in unpacked mods are detected, and very large game logs no longer slow it down.
+- **Fixes**: the "Back" and "More …" buttons in the map menu no longer jump away when tapped. Glass buttons swell the same in the PC window as in the truck. "Reset positions" also resets the arrival card and compass.
+
 ## 1.23.1 (2026-11-28)
 
 - **No more hangs with large mods**: CabPlay now reads company and city names from your mods in the background. With large mods the window used to show "Not responding" for minutes – even after every settings change. Mods are now only read again when they change, and much faster.
