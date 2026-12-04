@@ -4,6 +4,15 @@
 
 Alle Versionen von CabPlay (bis 1.12: ETS2 CarPlay). Die aktuelle Version gibt es unter [Releases](../../releases/latest).
 
+## 1.24.0 (04.12.2026)
+
+- **Seitenpunkte wie bei CarPlay**: Alle Punkte unten sind jetzt gleich große runde Punkte – auch für Widget-Seite und Dashboard – in Größe und Abstand wie im echten CarPlay. Auf Widget-Seite und Dashboard bleiben sie immer sichtbar und stehen an derselben Stelle wie auf dem Home-Bildschirm.
+- **Navi-Bildschirm in ATS**: Das Plugin lädt den Bildschirm jetzt schon im Menü nach, sobald das Spiel fertig geladen hat – damit z. B. das YTHQ-Tablet nicht schwarz bleibt (Issue #17).
+- **Routen über Mod-Straßen**: Kennt CabPlay ein Stück der Route nicht (Straßen aus Mods), zählt die Restentfernung dieses Stück jetzt mit. Vor der Lücke kommt keine falsche „Ankunft“ mehr und keine Abbiegeansage über die Lücke hinweg.
+- **Namen aus Mods**: Mods mit Umlauten oder chinesischen Zeichen im Namen werden jetzt gefunden. Hängt das Lesen sehr großer Mods, macht CabPlay eine Pause, statt es immer wieder zu versuchen.
+- **Handy-Steuerung**: Sperrt ein Virenscanner kurz die Datei mit dem Code, bleiben deine Handys trotzdem verbunden. Loslassen außerhalb der Fläche und abgebrochene Berührungen werden richtig erkannt.
+- **Viele Fehler behoben**: Kompass bei „Norden oben“, Wegweiser einer alten Route, Wechsel zwischen zwei Fremdsprachen, Sortieren in Sport, Songtext, „Positionen zurücksetzen“ in allen Kartenstilen, Assistenz im Standby, verschluckte Tipps nach dem Wischen, Widget „Jetzt läuft“, Symbole von Webseiten im Browser, 3D-Gebäude und Kartenkacheln.
+
 ## 1.23.2 (29.11.2026)
 
 - **Kein Absturz mehr bei YouTube im Browser**: Mit eingeschaltetem Werbeblocker konnte CabPlay nach wenigen Sekunden auf YouTube abstürzen. Die Skripte des Werbeblockers gehen jetzt gezielt und abgesichert in die Seite.

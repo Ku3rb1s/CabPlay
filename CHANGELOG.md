@@ -4,6 +4,15 @@ English · [Deutsch](CHANGELOG.de.md)
 
 All versions of CabPlay (up to 1.12: ETS2 CarPlay). Get the current version from [Releases](../../releases/latest).
 
+## 1.24.0 (2026-12-04)
+
+- **Page dots like CarPlay**: all dots at the bottom are now round dots of the same size – including the widget page and Dashboard – with the same size and spacing as real CarPlay. On the widget page and Dashboard they stay visible all the time and sit in the same place as on the Home screen.
+- **Navigation screen in ATS**: the plugin now reloads the screen while still in the menu, as soon as the game has finished loading – so that, for example, the YTHQ tablet no longer stays black (issue #17).
+- **Routes over mod roads**: if CabPlay doesn't know part of the route (roads from mods), the remaining distance now includes that part. Before the gap there is no false "arrival" and no turn announcement across the gap.
+- **Names from mods**: mods with umlauts or Chinese characters in their name are now found. If reading very large mods hangs, CabPlay takes a break instead of trying again and again.
+- **Phone remote**: if an antivirus briefly locks the file with the code, your phones stay connected. Releasing outside the area and cancelled touches are handled correctly.
+- **Lots of fixes**: compass with "North up", signposts of an old route, switching between two foreign languages, sorting in Sports, lyrics, "Reset positions" in all map styles, assistance in standby, swallowed taps after swiping, the Now Playing widget, website icons in the browser, 3D buildings and map tiles.
+
 ## 1.23.2 (2026-11-29)
 
 - **No more crash with YouTube in the browser**: with the ad blocker on, CabPlay could crash after a few seconds on YouTube. The ad blocker's scripts now go into the page in a targeted, safe way.
