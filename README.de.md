@@ -242,6 +242,7 @@ Die Anmeldung bleibt verschlüsselt auf deinem PC (`%APPDATA%\CabPlay`). Zum Abs
 
 - **Updates**: CabPlay schaut beim Start nach einer neuen Version, lädt sie und installiert sie beim Beenden – das Plugin gleich mit. Jede Datei wird per SHA-256 geprüft, Einstellungen bleiben erhalten. Ob es eine Desktop-Verknüpfung gibt, stellst du unter Softwareupdate ein
 - **Mods**: Firmen- und Städtenamen aus eingeschalteten Mods erscheinen auch auf der Karte. Karten-Mods (ProMods, RPM …) gehen nicht – dort passen Karte und Navi nicht, alles andere funktioniert
+- **Tablets**: Zubehör-Tablets, die das Navi zeigen (z. B. die Mod YTHQ Tablet), zeigen ebenfalls CabPlay – in ETS2 und ATS. CabPlay erkennt das Tablet und zeichnet das Bild in dessen Format; unter Einstellungen › Anzeige & Helligkeit › Display im Truck › Bild bei Tablet wählst du, ob Tablet oder Lkw-Display genau passen soll. Kameraspiegel und andere Zubehör-Displays laufen weiter
 - **Datensicherung**: Einstellungen › Allgemein › „Einstellungen sichern …“ schreibt Einstellungen, gelernte Blitzer und Videos in eine Datei. Unter Einstellungen › Allgemein › Zurücksetzen stellst du einzelne Bereiche (Kartenanzeigen, Dashboard, App-Namen, Ligen) oder alles zurück. Verlauf und Cookies der Video-Seiten löschst du unter Einstellungen › Video
 
 </details>

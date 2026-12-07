@@ -242,6 +242,7 @@ The sign-in stays encrypted on your PC (`%APPDATA%\CabPlay`). Playing from the l
 
 - **Updates**: CabPlay checks for a new version at start, downloads it and installs it when you close the app – the plugin too. Every file is checked with SHA-256, your settings stay. Whether there's a desktop shortcut is up to you under Software update
 - **Mods**: company and city names from enabled mods also appear on the map. Map mods (ProMods, RPM …) don't work – map and navigation won't match there, everything else works
+- **Tablets**: accessory tablets that show the navigation (e.g. the YTHQ Tablet mod) show CabPlay too – in ETS2 and ATS. CabPlay detects the tablet and draws the picture in its format; under Settings › Display & brightness › Display in the truck › Tablet picture you choose whether the tablet or the truck display should fit exactly. Camera mirrors and other accessory displays keep working
 - **Backup**: Settings › General › "Back up settings …" writes settings, learned speed cameras and videos to a file. Under Settings › General › Reset you can reset single areas (map overlays, dashboard, app names, leagues) or everything. Clear the video sites' history and cookies under Settings › Video
 
 </details>
