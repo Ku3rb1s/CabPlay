@@ -4,6 +4,11 @@
 
 Alle Versionen von CabPlay (bis 1.12: ETS2 CarPlay). Die aktuelle Version gibt es unter [Releases](../../releases/latest).
 
+## 1.24.1 (07.12.2026)
+
+- **YTHQ-Tablet zeigt CabPlay**: Mit eingebautem Tablet (YTHQ Tablet/GPS u. ä.) blieben Tablet und Navi-Display schwarz – das Tablet zeichnete über das Bild von CabPlay. Jetzt zeigen beide CabPlay. Andere Zubehör-Displays wie Kameraspiegel laufen unverändert weiter (Issue #17, #19).
+- **Format passend zum Tablet**: CabPlay erkennt das Tablet selbst und zeichnet das Bild in dessen Format. Tablet und Lkw-Display teilen sich ein Bild – unter Einstellungen › Anzeige & Helligkeit › Display im Truck › „Bild bei Tablet“ wählst du, welches genau passen soll. Baust du das Tablet aus, gilt nach wenigen Sekunden wieder das Format des Lkw-Displays.
+
 ## 1.24.0 (04.12.2026)
 
 - **Seitenpunkte wie bei CarPlay**: Alle Punkte unten sind jetzt gleich große runde Punkte – auch für Widget-Seite und Dashboard – in Größe und Abstand wie im echten CarPlay. Auf Widget-Seite und Dashboard bleiben sie immer sichtbar und stehen an derselben Stelle wie auf dem Home-Bildschirm.
