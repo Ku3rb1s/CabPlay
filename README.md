@@ -270,7 +270,7 @@ Older trucks like the Scania R or MAN TGX only show part of the navigation image
 Settings › General › Map data › Rebuild map now. CabPlay does this by itself after game updates.
 
 **The navigation display in the truck stays black or only shows "GPS".**
-CabPlay can't find its placeholder in the game then. Set the game's texture quality to the highest level and turn off mods that replace the navigation (e.g. GPS/PC). If it still doesn't work, attach `cabplay.log` (see above) and `game.log.txt` from `Documents\Euro Truck Simulator 2` to an issue.
+CabPlay can't find its placeholder in the game then. Set the game's texture quality to the highest level and turn off mods that replace the navigation (e.g. GPS/PC). Only one plugin can drive the navigation display: turn off other plugins that draw on it themselves (e.g. WestPlay, `westplay.dll` in `bin\win_x64\plugins`) – with both, the display and a tablet stay black. If it still doesn't work, attach `cabplay.log` (see above) and `game.log.txt` from `Documents\Euro Truck Simulator 2` to an issue.
 
 **Steam still shows the game as running after I quit.**
 CabPlay is finishing the map then, which the CabPlay icon in the Windows notification area shows. It closes by itself afterwards. You can also quit right away from the icon, the build then starts over next time.

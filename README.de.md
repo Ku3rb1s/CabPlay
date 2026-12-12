@@ -270,7 +270,7 @@ Nein. CabPlay startet mit dem Spiel und läuft im Hintergrund – alles ist auf 
 Einstellungen › Allgemein › Kartendaten › Karte jetzt neu erzeugen. Nach Spiel-Updates macht CabPlay das von selbst.
 
 **Das Navi-Display im Truck bleibt schwarz oder zeigt nur „GPS“.**
-CabPlay findet dann seinen Platzhalter im Spiel nicht. Die Texturqualität im Spiel auf die höchste Stufe stellen und Mods ausschalten, die das Navi ersetzen (z. B. GPS/PC). Klappt es dann noch nicht, `cabplay.log` (siehe oben) und `game.log.txt` aus `Dokumente\Euro Truck Simulator 2` als Issue anhängen.
+CabPlay findet dann seinen Platzhalter im Spiel nicht. Die Texturqualität im Spiel auf die höchste Stufe stellen und Mods ausschalten, die das Navi ersetzen (z. B. GPS/PC). Nur ein Plugin kann das Navi-Display steuern: andere Plugins, die selbst darauf zeichnen (z. B. WestPlay, `westplay.dll` in `bin\win_x64\plugins`), ausschalten – mit beiden bleiben Display und Tablet schwarz. Klappt es dann noch nicht, `cabplay.log` (siehe oben) und `game.log.txt` aus `Dokumente\Euro Truck Simulator 2` als Issue anhängen.
 
 **Steam zeigt das Spiel nach dem Beenden noch als laufend.**
 Dann baut CabPlay gerade die Karte fertig, das zeigt das CabPlay-Symbol im Infobereich von Windows. Danach beendet es sich von selbst. Über das Symbol kannst du auch sofort beenden, der Bau beginnt dann beim nächsten Mal neu.
