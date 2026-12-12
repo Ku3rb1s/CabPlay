@@ -4,6 +4,13 @@
 
 Alle Versionen von CabPlay (bis 1.12: ETS2 CarPlay). Die aktuelle Version gibt es unter [Releases](../../releases/latest).
 
+## 1.24.2 (12.12.2026)
+
+- **Rückwärtsgang im Kombiinstrument**: In der Draufsicht beim Rückwärtsfahren fehlte die obere Hälfte des Bodens – Straße und Gelände liefen in der Bildmitte ins Schwarze aus. Jetzt ist der Boden überall gleichmäßig.
+- **Dashboard aufgeräumt**: Die Kacheln sind wieder genau so hoch wie die Seitenleiste. Die Punkte unten blenden im Dashboard und auf der Widget-Seite nach drei Sekunden aus und kommen bei jeder Berührung zurück, auf den App-Seiten bleiben sie stehen. Das Tempolimit sitzt im Kartenstil Apple ganz oben rechts.
+- **Liquid Glass**: Die Glasflächen haben eine feine Schattierung in der Wölbung und wirken dadurch plastischer.
+- **Tablet und Zubehör-Displays stabiler**: Mehrere Absicherungen im Plugin, unter anderem beim Wechsel des Lkw und beim Ausbauen des Tablets. Ist ein anderes Plugin geladen, das ebenfalls das Navi-Display steuert (z. B. WestPlay), steht ein Hinweis im Log (Issue #17).
+
 ## 1.24.1 (07.12.2026)
 
 - **YTHQ-Tablet zeigt CabPlay**: Mit eingebautem Tablet (YTHQ Tablet/GPS u. ä.) blieben Tablet und Navi-Display schwarz – das Tablet zeichnete über das Bild von CabPlay. Jetzt zeigen beide CabPlay. Andere Zubehör-Displays wie Kameraspiegel laufen unverändert weiter (Issue #17, #19).

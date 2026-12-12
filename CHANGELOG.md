@@ -4,6 +4,13 @@ English · [Deutsch](CHANGELOG.de.md)
 
 All versions of CabPlay (up to 1.12: ETS2 CarPlay). Get the current version from [Releases](../../releases/latest).
 
+## 1.24.2 (2026-12-12)
+
+- **Reverse gear in the instrument cluster**: in the top-down view while reversing, the upper half of the ground was missing – road and terrain faded to black in the middle of the picture. Now the ground is even everywhere.
+- **Tidier Dashboard**: the tiles are exactly as tall as the sidebar again. The dots at the bottom fade out after three seconds on the Dashboard and the widget page and come back with every touch; on the app pages they stay. With the Apple map style, the speed limit sits right at the top right.
+- **Liquid Glass**: the glass surfaces have a subtle shading in their curve and look more three-dimensional.
+- **Tablet and accessory displays more robust**: several safeguards in the plugin, among others when changing trucks and when removing the tablet. If another plugin that also drives the navigation display is loaded (e.g. WestPlay), the log shows a note (issue #17).
+
 ## 1.24.1 (2026-12-07)
 
 - **YTHQ tablet shows CabPlay**: with a tablet installed (YTHQ Tablet/GPS and similar), the tablet and the navigation display stayed black – the tablet drew over CabPlay's picture. Now both show CabPlay. Other accessory displays such as camera mirrors keep working as before (issue #17, #19).
