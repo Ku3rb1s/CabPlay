@@ -96,6 +96,31 @@ With CabPlay Ultra, CabPlay can also take over the digital instrument cluster be
 
 To switch it on: in the CabPlay menu in the game under **Instrument cluster · Beta** (trucks with a fully digital cluster, e.g. Volvo FH). You pick from nine designs in the app under Settings › Instrument cluster, and the game's display key (**I** by default) cycles through the ones you selected.
 
+## Wallpapers
+
+<p align="center"><img src="bilder/hintergruende.png" alt="&quot;Layers&quot; wallpapers in eight colours, each in light and dark" width="900"><br><sub>"Layers" in eight colours: blue, lavender, rosé, aqua, green, gold, silver and sunset</sub></p>
+
+| | |
+|---|---|
+| ![Home screen with the lavender wallpaper, light](bilder/en/wallpaper-light.png) | ![Home screen with the sunset wallpaper, dark](bilder/en/wallpaper-dark.png) |
+| Lavender in light mode | Sunset in dark mode |
+
+"Layers" changes with light and dark mode. Choose it under Settings › Wallpaper – you can also use a picture of your own there.
+
+## Languages
+
+The interface, voice guidance, on-screen keyboard and the menu in the game come in twelve languages:
+
+| Language | Translation |
+|---|---|
+| English · Deutsch | main languages |
+| 简体中文 · 繁體中文 (Chinese, Simplified and Traditional) | by KloseY |
+| Français · Español · Português do Brasil | translated with AI |
+| Polski · Čeština · Magyar | translated with AI |
+| Türkçe · Русский | translated with AI |
+
+The AI translations haven't been checked by native speakers yet. Something sounds wrong? Please open an [issue](../../issues) – every correction helps.
+
 ## Requirements
 
 - Windows 10 or 11 (64-bit)

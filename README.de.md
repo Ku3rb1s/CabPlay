@@ -96,6 +96,31 @@ Mit CabPlay Ultra übernimmt CabPlay auf Wunsch auch das digitale Kombiinstrumen
 
 Einschalten: im CabPlay-Menü im Spiel unter **Kombiinstrument · Beta** (Trucks mit voll digitalem Kombiinstrument, z. B. Volvo FH). Neun Designs stellst du in der App unter Einstellungen › Kombiinstrument ein, die Displaytaste des Spiels (ab Werk **I**) schaltet durch die ausgewählten.
 
+## Hintergründe
+
+<p align="center"><img src="bilder/hintergruende.png" alt="Hintergründe „Schichten“ in acht Farben, je hell und dunkel" width="900"><br><sub>„Schichten“ in acht Farben: Blau, Lavendel, Rosé, Aqua, Grün, Gold, Silber und Abendrot</sub></p>
+
+| | |
+|---|---|
+| ![Home-Bildschirm mit „Schichten Lavendel“, hell](bilder/de/wallpaper-light.png) | ![Home-Bildschirm mit „Schichten Abendrot“, dunkel](bilder/de/wallpaper-dark.png) |
+| Lavendel, helle Darstellung | Abendrot, dunkle Darstellung |
+
+„Schichten“ wechselt mit Hell und Dunkel. Auswählen unter Einstellungen › Hintergrundbild – dort kannst du auch ein eigenes Bild nehmen.
+
+## Sprachen
+
+Oberfläche, Ansagen, Bildschirmtastatur und das Menü im Spiel gibt es in zwölf Sprachen:
+
+| Sprache | Übersetzung |
+|---|---|
+| Deutsch · English | Hauptsprachen |
+| 简体中文 · 繁體中文 (Chinesisch, vereinfacht und traditionell) | von KloseY |
+| Français · Español · Português do Brasil | mit KI übersetzt |
+| Polski · Čeština · Magyar | mit KI übersetzt |
+| Türkçe · Русский | mit KI übersetzt |
+
+Die KI-Übersetzungen hat noch kein Muttersprachler geprüft. Klingt etwas falsch? Schreib es gern als [Issue](../../issues) – jede Korrektur hilft.
+
 ## Voraussetzungen
 
 - Windows 10 oder 11 (64 Bit)
