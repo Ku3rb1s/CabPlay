@@ -116,6 +116,8 @@ With CabPlay Ultra, CabPlay also takes over the digital instrument cluster behin
 
 <p align="center"><img src="bilder/en/assistenz.gif" alt="Driver assistance: your lane in blue, traffic in every lane" width="800"><br><sub>Driver assistance: your lane in blue, traffic in every lane</sub></p>
 
+<p align="center"><img src="bilder/en/kombi-navi.gif" alt="Navigation in the instrument cluster: map with dials and lane guidance" width="800"><br><sub>Navigation in the instrument cluster: map with dials and lane guidance</sub></p>
+
 <p align="center">
 <img src="bilder/en/kombi-rund.webp" alt="Dials with mountains behind them" width="49%">
 <img src="bilder/en/kombi-balken.webp" alt="Bars with the road in the middle" width="49%">

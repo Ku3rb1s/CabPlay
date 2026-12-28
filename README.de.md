@@ -116,6 +116,8 @@ Mit CabPlay Ultra übernimmt CabPlay auch das digitale Kombiinstrument hinter de
 
 <p align="center"><img src="bilder/de/assistenz.gif" alt="Fahrassistenz: deine Spur in Blau, Verkehr in allen Spuren" width="800"><br><sub>Fahrassistenz: deine Spur in Blau, Verkehr in allen Spuren</sub></p>
 
+<p align="center"><img src="bilder/de/kombi-navi.gif" alt="Navigation im Kombiinstrument: Karte mit Rundinstrumenten und Spurempfehlung" width="800"><br><sub>Navigation im Kombiinstrument: Karte mit Rundinstrumenten und Spurempfehlung</sub></p>
+
 <p align="center">
 <img src="bilder/de/kombi-rund.webp" alt="Rundinstrumente vor Bergen" width="49%">
 <img src="bilder/de/kombi-balken.webp" alt="Balken mit Straße in der Mitte" width="49%">
