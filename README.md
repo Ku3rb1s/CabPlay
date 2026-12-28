@@ -16,31 +16,72 @@ Real navigation with lane guidance, Spotify, radio, your job and the dispatcher 
 
 English · [Deutsch](README.de.md)
 
-<img src="bilder/cockpit.jpg" alt="CabPlay on the navigation display of a Volvo FH in Euro Truck Simulator 2" width="900"><br><sub>In the game: CabPlay on the display of a Volvo FH</sub>
+[Screenshots](#navigation) · [Install](#ready-in-3-steps) · [Languages](#languages) · [All the details](#all-the-details) · [Changelog](CHANGELOG.md)
+
+<img src="bilder/cockpit.webp" alt="CabPlay on the navigation display of a Volvo FH in Euro Truck Simulator 2" width="900"><br><sub>In the game: CabPlay on the display of a Volvo FH</sub>
 
 </div>
 
 ## What you get
 
-🧭 **Navigation like in a real car** – turn-by-turn directions, the right lane before every junction, signposts like "Exit right · A1 towards Linz", traffic lights with countdown and voice guidance, optionally with a natural-sounding AI voice.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-🔎 **Search for destinations in CabPlay** – cities, companies, fuel stations, rest stops and workshops, with favorites and up to three routes to choose from. The game's own navigation then guides you.
+**🧭 Navigation like in a real car**<br>
+Turn-by-turn directions, the right lane, signposts, traffic lights with countdown and voice guidance – with a natural AI voice if you like.
 
-🗺️ **A map built from your game** – made from your own game files with all your DLCs: roads with their lanes, bridges, buildings, water, forests, company yards. In the style of Google Maps or Apple Maps, light and dark – Apple Maps with the speed limit at the top right and buttons that only appear after a tap.
+</td>
+<td width="50%" valign="top">
 
-🚘 **CabPlay Ultra in the instrument cluster** – CabPlay behind the steering wheel too: speed and revs, navigation, music or the map, and a driver assistance view with the traffic around you like in a Tesla.
+**🔎 Search for destinations**<br>
+Cities, companies, fuel stations, rest stops and workshops, with favorites and up to three routes to choose from.
 
-🎵 **Music** – Spotify with cover art, library and synced lyrics, plus more than 110 radio stations and the stations from your game.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-🚚 **Everything for the trip** – your job with deadline and buffer, a dispatcher who texts and calls, vehicle data with warning lights, speed camera and weigh station alerts, fuel & rest stops, weather, a logbook with a map of your routes – and the mirror camera as a blind spot view when you indicate.
+**🗺️ A map built from your game**<br>
+Made from your own game files with all your DLCs. In the style of Google Maps or Apple Maps, light and dark.
 
-⚽ **And more** – live football, NFL and Formula 1, videos from YouTube, Twitch and TikTok (also as picture in picture), a dashboard the way you like it, with a widget page like CarPlay to its left – clock, weather, music and more – and an optional voice assistant that runs entirely on your PC.
+</td>
+<td width="50%" valign="top">
 
-🌐 **A browser like Safari** – web pages right in the truck: tabs, favorites, private browsing, ad and pop-up blocking by Ghostery, an address bar with a magnifier and Paste like on the iPhone, plus an on-screen keyboard with word suggestions – Chinese with pinyin, too.
+**🚘 CabPlay Ultra**<br>
+CabPlay behind the steering wheel too: speed, navigation, music, map and driver assistance with the traffic around you.
 
-✨ **In the design of iOS 27** – Liquid Glass with real light refraction at the edges, a sliding selection in every bar, menus and settings like on the iPhone, app icons in Default, Dark and Clear.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-🖱️ **Control it your way** – with the mouse right on the display in the cab, with steering wheel buttons, the keyboard or your phone – and you type into text fields straight from your PC keyboard. The interface comes in twelve languages: English, German, French, Spanish, Portuguese (Brazil), Polish, Czech, Hungarian, Turkish, Russian and Chinese (Simplified and Traditional).
+**🎵 Music and radio**<br>
+Spotify with cover art, library and lyrics, more than 110 radio stations and the stations from your game.
+
+</td>
+<td width="50%" valign="top">
+
+**🚚 Everything for the trip**<br>
+Job, dispatcher, vehicle data, speed camera and weigh station alerts, fuel & rest stops, weather, logbook and mirror camera.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**⚽ And more**<br>
+Live sports, videos (also as picture in picture), a browser like Safari, widgets and a voice assistant that runs on your PC.
+
+</td>
+<td width="50%" valign="top">
+
+**🖱️ Control it your way**<br>
+With the mouse right on the display in the cab, with steering wheel buttons, the keyboard or your phone – in twelve languages.
+
+</td>
+</tr>
+</table>
 
 ## Ready in 3 steps
 
@@ -50,76 +91,122 @@ English · [Deutsch](README.de.md)
 
 From then on CabPlay starts with the game and keeps itself up to date. Nothing in the game itself is changed.
 
-## Screenshots
 
-<p align="center"><img src="bilder/en/fahrt.gif" alt="A drive through Amsterdam with CabPlay" width="800"><br><sub>Through Amsterdam to the company yard: lane guidance, turn after turn</sub></p>
+## Navigation
 
-| | |
-|---|---|
-| ![Exit right with lane guidance – and what changes at the border](bilder/en/nav-light.png) | ![Almost there: exit right to the company yard](bilder/en/nav-dark.png) |
-| Exit right with lane guidance – and what changes at the border | Almost there: exit right to the company yard |
-| ![Up to three routes to choose from, in the style of Apple Maps](bilder/en/routes.png) | ![Destination search in the style of Google Maps](bilder/en/search.png) |
-| Up to three routes to choose from, in the style of Apple Maps | Destination search in the style of Google Maps |
-| ![Apple Maps like in the car: speed limit at the top right, buttons after a tap](bilder/en/apple-dark.png) | ![Dashboard at night](bilder/en/dashboard-dark.png) |
-| Apple Maps like in the car: speed limit at the top right, buttons after a tap | Dashboard at night: navigation and music side by side |
-| ![Widget page to the left of the dashboard: clock and weather](bilder/en/widgets.png) | ![Customize Icons: Default, Dark and Clear](bilder/en/icons.png) |
-| Widget page to the left of the dashboard, stacks to swipe through | Customize Icons: Default, Dark and Clear |
-| ![American Truck Simulator: miles, US signs, 12-hour clock](bilder/en/ats-nav.png) | ![ATS dashboard at night](bilder/en/ats-dashboard.png) |
-| American Truck Simulator: miles, US signs, 12-hour clock | ATS dashboard at night |
-| ![The dispatcher calls](bilder/en/call.png) | ![Voice assistant – runs entirely on your PC](bilder/en/voice.png) |
-| The dispatcher calls | Voice assistant – runs entirely on your PC |
-| ![Spotify](bilder/en/music.png) | ![More than 110 radio stations](bilder/en/radio.png) |
-| Spotify | More than 110 radio stations |
-| ![Job with deadline, buffer and next break](bilder/en/job.png) | ![Vehicle with condition and warning lights](bilder/en/truck.png) |
-| Job with deadline, buffer and next break | Vehicle with condition and warning lights |
-| ![Weather where you are](bilder/en/weather.png) | ![Live scores](bilder/en/sports.png) |
-| Weather where you are | Live scores |
-| ![Browser like Safari: favorites and privacy report](bilder/en/browser.png) | ![On-screen keyboard with word suggestions](bilder/en/keyboard.png) |
-| Browser like Safari: favorites, privacy report, ad blocker | On-screen keyboard with word suggestions |
-| ![Settings in the design of iOS 27](bilder/en/settings.png) | ![CabPlay Ultra app: the instrument cluster with live preview](bilder/en/ultra.png) |
-| Settings in the design of iOS 27, widgets in their own row | CabPlay Ultra app: the instrument cluster with live preview |
+<p align="center"><img src="bilder/en/fahrt.gif" alt="Through Amsterdam to the company yard: lane guidance, turn after turn" width="800"><br><sub>Through Amsterdam to the company yard: lane guidance, turn after turn</sub></p>
+
+<p align="center">
+<img src="bilder/en/nav-light.webp" alt="Lane guidance and what changes at the border" width="49%">
+<img src="bilder/en/apple-dark.webp" alt="In the style of Apple Maps" width="49%">
+<br><sub>Lane guidance and what changes at the border &nbsp;·&nbsp; In the style of Apple Maps</sub>
+</p>
+
+<p align="center">
+<img src="bilder/en/routes.webp" alt="Up to three routes to choose from" width="49%">
+<img src="bilder/en/search.webp" alt="Destination search in the style of Google Maps" width="49%">
+<br><sub>Up to three routes to choose from &nbsp;·&nbsp; Destination search in the style of Google Maps</sub>
+</p>
 
 ## CabPlay Ultra in the instrument cluster
 
-<p align="center"><img src="bilder/kombi-cockpit.jpg" alt="Driver assistance view in the instrument cluster of a Volvo FH, CabPlay on the navigation display next to it" width="900"><br><sub>In the game: driver assistance in the instrument cluster, CabPlay on the navigation display</sub></p>
+<p align="center"><img src="bilder/kombi-cockpit.webp" alt="In the game: driver assistance in the instrument cluster, CabPlay on the navigation display" width="900"><br><sub>In the game: driver assistance in the instrument cluster, CabPlay on the navigation display</sub></p>
 
-With CabPlay Ultra, CabPlay can also take over the digital instrument cluster behind the steering wheel. The **driver assistance** view shows the road ahead from your game's map – with lanes, junctions, elevation and bridges – and the traffic around you as vehicle models with brake lights. The blue lane shows your route, adaptive cruise control marks the vehicle ahead, plus traffic lights, speed limits and roadworks.
+With CabPlay Ultra, CabPlay also takes over the digital instrument cluster behind the steering wheel. The **driver assistance** view shows the road from your game's map – with lanes, junctions, elevation and bridges – and the traffic around you. The blue lane shows your route, adaptive cruise control marks the vehicle ahead.
 
-| | |
-|---|---|
-| ![Driver assistance: blue lane, vehicle ahead with distance, traffic in every lane](bilder/kombi-fahrassistenz.png) | ![American Truck Simulator: yellow lines, US signs, miles](bilder/kombi-ats.png) |
-| Driver assistance: your lane in blue, the vehicle ahead with its distance | In ATS with yellow lines, US signs and miles |
-| ![Map design in the game](bilder/kombi-karte.jpg) | ![Driver assistance in the game](bilder/kombi-spiel.jpg) |
-| Map with dials in the game | Driver assistance in the game |
-| ![Music design with large cover art](bilder/kombi-musik.jpg) | ![Dials with navigation and music](bilder/kombi-rund.jpg) |
-| Music with large cover art | Dials with navigation and music, night blue background |
+<p align="center"><img src="bilder/en/assistenz.gif" alt="Driver assistance: your lane in blue, traffic in every lane" width="800"><br><sub>Driver assistance: your lane in blue, traffic in every lane</sub></p>
 
-To switch it on: in the CabPlay menu in the game under **Instrument cluster · Beta** (trucks with a fully digital cluster, e.g. Volvo FH). You pick from nine designs in the app under Settings › Instrument cluster, and the game's display key (**I** by default) cycles through the ones you selected.
+<p align="center">
+<img src="bilder/en/kombi-rund.webp" alt="Dials with mountains behind them" width="49%">
+<img src="bilder/en/kombi-balken.webp" alt="Bars with the road in the middle" width="49%">
+<br><sub>Dials with mountains behind them &nbsp;·&nbsp; Bars with the road in the middle</sub>
+</p>
+
+<p align="center">
+<img src="bilder/en/kombi-musik.webp" alt="Music with large cover art" width="49%">
+<img src="bilder/en/kombi-klassisch.webp" alt="Classic gauges" width="49%">
+<br><sub>Music with large cover art &nbsp;·&nbsp; Classic gauges</sub>
+</p>
+
+To switch it on: in the CabPlay menu in the game (Ctrl + F8) under **Instrument cluster · Beta**, for trucks with a fully digital cluster like the Volvo FH. There are nine designs, and the game's display key (**I** by default) cycles through the ones you selected.
+
+<p align="center"><img src="bilder/en/ultra.webp" alt="CabPlay Ultra app: design, background and colour with a live preview" width="640"><br><sub>CabPlay Ultra app: design, background and colour with a live preview</sub></p>
+
+## Dashboard and widgets
+
+<p align="center">
+<img src="bilder/en/dashboard-dark.webp" alt="Navigation and music side by side" width="49%">
+<img src="bilder/en/dashboard-light.webp" alt="The dashboard in light mode" width="49%">
+<br><sub>Navigation and music side by side &nbsp;·&nbsp; The dashboard in light mode</sub>
+</p>
+
+<p align="center">
+<img src="bilder/en/widgets.webp" alt="Widget page to the left of the dashboard" width="49%">
+<img src="bilder/en/icons.webp" alt="App icons in Default, Dark and Clear" width="49%">
+<br><sub>Widget page to the left of the dashboard &nbsp;·&nbsp; App icons in Default, Dark and Clear</sub>
+</p>
+
+## On the road
+
+<p align="center">
+<img src="bilder/en/job.webp" alt="Job with deadline, buffer and next break" width="49%">
+<img src="bilder/en/truck.webp" alt="Vehicle with condition and warning lights" width="49%">
+<br><sub>Job with deadline, buffer and next break &nbsp;·&nbsp; Vehicle with condition and warning lights</sub>
+</p>
+
+<p align="center">
+<img src="bilder/en/call.webp" alt="The dispatcher calls" width="49%">
+<img src="bilder/en/voice.webp" alt="Voice assistant, runs on your PC" width="49%">
+<br><sub>The dispatcher calls &nbsp;·&nbsp; Voice assistant, runs on your PC</sub>
+</p>
+
+## Music, sports and more
+
+<p align="center">
+<img src="bilder/en/music.webp" alt="Spotify" width="49%">
+<img src="bilder/en/radio.webp" alt="More than 110 radio stations" width="49%">
+<br><sub>Spotify &nbsp;·&nbsp; More than 110 radio stations</sub>
+</p>
+
+<p align="center">
+<img src="bilder/en/sports.webp" alt="Live scores" width="49%">
+<img src="bilder/en/weather.webp" alt="Weather where you are" width="49%">
+<br><sub>Live scores &nbsp;·&nbsp; Weather where you are</sub>
+</p>
+
+<p align="center">
+<img src="bilder/en/browser.webp" alt="Browser like Safari" width="49%">
+<img src="bilder/en/keyboard.webp" alt="On-screen keyboard with word suggestions" width="49%">
+<br><sub>Browser like Safari &nbsp;·&nbsp; On-screen keyboard with word suggestions</sub>
+</p>
+
+## American Truck Simulator
+
+<p align="center">
+<img src="bilder/en/ats-nav.webp" alt="Miles, US signs and a 12-hour clock" width="49%">
+<img src="bilder/en/ats-dashboard.webp" alt="ATS dashboard at night" width="49%">
+<br><sub>Miles, US signs and a 12-hour clock &nbsp;·&nbsp; ATS dashboard at night</sub>
+</p>
+
+<p align="center"><img src="bilder/en/kombi-ats.webp" alt="Driver assistance in ATS with yellow lines and US signs" width="640"><br><sub>Driver assistance in ATS with yellow lines and US signs</sub></p>
 
 ## Wallpapers
 
-<p align="center"><img src="bilder/hintergruende.png" alt="&quot;Layers&quot; wallpapers in eight colours, each in light and dark" width="900"><br><sub>"Layers" in eight colours: blue, lavender, rosé, aqua, green, gold, silver and sunset</sub></p>
+<p align="center"><img src="bilder/hintergruende.webp" alt="&quot;Layers&quot; in eight colours: blue, lavender, rosé, aqua, green, gold, silver and sunset" width="900"><br><sub>&quot;Layers&quot; in eight colours: blue, lavender, rosé, aqua, green, gold, silver and sunset</sub></p>
 
-| | |
-|---|---|
-| ![Home screen with the lavender wallpaper, light](bilder/en/wallpaper-light.png) | ![Home screen with the sunset wallpaper, dark](bilder/en/wallpaper-dark.png) |
-| Lavender in light mode | Sunset in dark mode |
+<p align="center">
+<img src="bilder/en/wallpaper-light.webp" alt="Lavender, light" width="49%">
+<img src="bilder/en/wallpaper-dark.webp" alt="Sunset, dark" width="49%">
+<br><sub>Lavender, light &nbsp;·&nbsp; Sunset, dark</sub>
+</p>
 
 "Layers" changes with light and dark mode. Choose it under Settings › Wallpaper – you can also use a picture of your own there.
 
 ## Languages
 
-The interface, voice guidance, on-screen keyboard and the menu in the game come in twelve languages:
+<p align="center"><b>English · Deutsch · Français · Español · Português do Brasil · Polski<br>Čeština · Magyar · Türkçe · Русский · 简体中文 · 繁體中文</b></p>
 
-| Language | Translation |
-|---|---|
-| English · Deutsch | main languages |
-| 简体中文 · 繁體中文 (Chinese, Simplified and Traditional) | by KloseY |
-| Français · Español · Português do Brasil | translated with AI |
-| Polski · Čeština · Magyar | translated with AI |
-| Türkçe · Русский | translated with AI |
-
-The AI translations haven't been checked by native speakers yet. Something sounds wrong? Please open an [issue](../../issues) – every correction helps.
+The interface, voice guidance, on-screen keyboard and the menu in the game come in all twelve languages. Something sounds wrong? Please open an [issue](../../issues) – every correction helps.
 
 ## Requirements
 

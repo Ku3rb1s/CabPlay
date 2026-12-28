@@ -16,31 +16,72 @@ Echte Navigation mit Spurhinweisen, Spotify, Radio, Auftrag und Disponent – di
 
 [English](README.md) · Deutsch
 
-<img src="bilder/cockpit.jpg" alt="CabPlay auf dem Navi-Display eines Volvo FH in Euro Truck Simulator 2" width="900"><br><sub>Im Spiel: CabPlay auf dem Display eines Volvo FH</sub>
+[Bilder](#navigation) · [Installieren](#in-3-schritten-startklar) · [Sprachen](#sprachen) · [Alles im Detail](#alles-im-detail) · [Änderungen](CHANGELOG.de.md)
+
+<img src="bilder/cockpit.webp" alt="CabPlay auf dem Navi-Display eines Volvo FH in Euro Truck Simulator 2" width="900"><br><sub>Im Spiel: CabPlay auf dem Display eines Volvo FH</sub>
 
 </div>
 
 ## Was dich erwartet
 
-🧭 **Navigation wie im echten Auto** – Abbiegehinweise, die passende Spur vor jeder Kreuzung, Wegweiser wie „Ausfahrt rechts · A1 Richtung Linz“, Ampeln mit Restzeit und Ansagen, auf Wunsch mit natürlich klingender KI-Stimme.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-🔎 **Ziele in CabPlay suchen** – Städte, Firmen, Tankstellen, Rastplätze und Werkstätten, mit Favoriten und bis zu drei Routen zur Auswahl. Gefahren wird mit dem Navi des Spiels.
+**🧭 Navigation wie im echten Auto**<br>
+Abbiegehinweise, die passende Spur, Wegweiser, Ampeln mit Restzeit und Ansagen – auf Wunsch mit natürlicher KI-Stimme.
 
-🗺️ **Eine Karte aus deinem Spiel** – gebaut aus deinen eigenen Spieldateien, mit allen DLCs: Straßen mit ihren Spuren, Brücken, Gebäude, Wasser, Wälder, Firmengelände. Im Stil von Google Maps oder Apple Karten, hell und dunkel – Apple Karten mit Tempolimit oben rechts und Knöpfen, die erst nach einem Tipp erscheinen.
+</td>
+<td width="50%" valign="top">
 
-🚘 **CabPlay Ultra im Kombiinstrument** – CabPlay auch hinter dem Lenkrad: Tacho und Drehzahl, Navi, Musik oder Karte, und die Fahrassistenz-Ansicht mit dem Verkehr ringsum wie in einem Tesla.
+**🔎 Ziele suchen**<br>
+Städte, Firmen, Tankstellen, Rastplätze und Werkstätten, mit Favoriten und bis zu drei Routen zur Auswahl.
 
-🎵 **Musik** – Spotify mit Cover, Mediathek und mitlaufenden Songtexten, dazu über 110 Radiosender und die Sender aus deinem Spiel.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-🚚 **Alles rund um die Tour** – Auftrag mit Lieferfrist und Puffer, Disponent per Nachricht und Anruf, Fahrzeugdaten mit Kontrollleuchten, Blitzer- und Waagenwarner, Tanken & Rasten, Wetter, ein Fahrtenbuch mit Karte deiner Strecken – und beim Blinken die Spiegelkamera als Totwinkel-Bild.
+**🗺️ Karte aus deinem Spiel**<br>
+Aus deinen Spieldateien gebaut, mit allen DLCs. Im Stil von Google Maps oder Apple Karten, hell und dunkel.
 
-⚽ **Und noch mehr** – Live-Fußball, NFL und Formel 1, Videos von YouTube, Twitch und TikTok (auch als Bild im Bild), ein Dashboard nach deinem Geschmack, links daneben eine Widget-Seite wie bei CarPlay mit Uhr, Wetter, Musik und mehr, und ein optionaler Sprachassistent, der komplett auf deinem PC läuft.
+</td>
+<td width="50%" valign="top">
 
-🌐 **Ein Browser wie Safari** – Webseiten direkt im Truck: Tabs, Favoriten, privates Surfen, Werbe- und Pop-up-Blocker von Ghostery, eine Adresszeile mit Lupe und Einsetzen wie auf dem iPhone, dazu eine Bildschirmtastatur mit Wortvorschlägen – auch Chinesisch mit Pinyin.
+**🚘 CabPlay Ultra**<br>
+CabPlay auch hinter dem Lenkrad: Tacho, Navi, Musik, Karte und Fahrassistenz mit dem Verkehr ringsum.
 
-✨ **Im Design von iOS 27** – Liquid Glass mit echter Lichtbrechung an den Kanten, eine gleitende Auswahl in jeder Leiste, Menüs und Einstellungen wie auf dem iPhone, App-Icons in Standard, Dunkel und Klar.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-🖱️ **Bedienung, wie du willst** – mit der Maus direkt auf dem Display im Cockpit, mit Lenkrad-Tasten, per Tastatur oder vom Handy aus – in Textfelder tippst du direkt mit der Tastatur des PCs. Die Oberfläche gibt es in zwölf Sprachen: Deutsch, Englisch, Französisch, Spanisch, Portugiesisch (Brasilien), Polnisch, Tschechisch, Ungarisch, Türkisch, Russisch und Chinesisch (vereinfacht und traditionell).
+**🎵 Musik und Radio**<br>
+Spotify mit Cover, Mediathek und Songtexten, über 110 Radiosender und die Sender aus deinem Spiel.
+
+</td>
+<td width="50%" valign="top">
+
+**🚚 Alles rund um die Tour**<br>
+Auftrag, Disponent, Fahrzeugdaten, Blitzer- und Waagenwarner, Tanken & Rasten, Wetter, Fahrtenbuch und Spiegelkamera.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**⚽ Und noch mehr**<br>
+Live-Sport, Videos (auch als Bild im Bild), ein Browser wie Safari, Widgets und ein Sprachassistent, der auf deinem PC läuft.
+
+</td>
+<td width="50%" valign="top">
+
+**🖱️ Bedienung, wie du willst**<br>
+Mit der Maus direkt auf dem Display im Cockpit, mit Lenkrad-Tasten, Tastatur oder Handy – in zwölf Sprachen.
+
+</td>
+</tr>
+</table>
 
 ## In 3 Schritten startklar
 
@@ -50,76 +91,122 @@ Echte Navigation mit Spurhinweisen, Spotify, Radio, Auftrag und Disponent – di
 
 Ab dann startet CabPlay automatisch mit dem Spiel und hält sich selbst aktuell. Am Spiel selbst wird nichts verändert.
 
-## Bilder
 
-<p align="center"><img src="bilder/de/fahrt.gif" alt="Eine Fahrt durch Amsterdam mit CabPlay" width="800"><br><sub>Durch Amsterdam bis aufs Firmengelände: Spurempfehlung, Abbiegung für Abbiegung</sub></p>
+## Navigation
 
-| | |
-|---|---|
-| ![Ausfahrt rechts mit Spurempfehlung – und was sich an der Grenze ändert](bilder/de/nav-light.png) | ![Fast da: rechts ab aufs Firmengelände](bilder/de/nav-dark.png) |
-| Ausfahrt rechts mit Spurempfehlung – und was sich an der Grenze ändert | Fast da: rechts ab aufs Firmengelände |
-| ![Bis zu drei Routen zur Auswahl, im Stil von Apple Karten](bilder/de/routes.png) | ![Zielsuche im Stil von Google Maps](bilder/de/search.png) |
-| Bis zu drei Routen zur Auswahl, im Stil von Apple Karten | Zielsuche im Stil von Google Maps |
-| ![Apple Karten wie im Auto: Tempolimit oben rechts, Knöpfe nach einem Tipp](bilder/de/apple-dark.png) | ![Dashboard bei Nacht](bilder/de/dashboard-dark.png) |
-| Apple Karten wie im Auto: Tempolimit oben rechts, Knöpfe nach einem Tipp | Dashboard bei Nacht: Navi und Musik nebeneinander |
-| ![Widget-Seite links vom Dashboard: Uhr und Wetter](bilder/de/widgets.png) | ![Symbole anpassen: Standard, Dunkel und Klar](bilder/de/icons.png) |
-| Widget-Seite links vom Dashboard, Stapel zum Durchwischen | Symbole anpassen: Standard, Dunkel und Klar |
-| ![American Truck Simulator: Meilen, US-Schilder, 12-Stunden-Uhr](bilder/de/ats-nav.png) | ![ATS-Dashboard bei Nacht](bilder/de/ats-dashboard.png) |
-| American Truck Simulator: Meilen, US-Schilder, 12-Stunden-Uhr | ATS-Dashboard bei Nacht |
-| ![Der Disponent ruft an](bilder/de/call.png) | ![Sprachassistent – läuft komplett auf deinem PC](bilder/de/voice.png) |
-| Der Disponent ruft an | Sprachassistent – läuft komplett auf deinem PC |
-| ![Spotify](bilder/de/music.png) | ![Über 110 Radiosender](bilder/de/radio.png) |
-| Spotify | Über 110 Radiosender |
-| ![Auftrag mit Lieferfrist, Puffer und nächster Pause](bilder/de/job.png) | ![Fahrzeug mit Zustand und Kontrollleuchten](bilder/de/truck.png) |
-| Auftrag mit Lieferfrist, Puffer und nächster Pause | Fahrzeug mit Zustand und Kontrollleuchten |
-| ![Wetter dort, wo du gerade bist](bilder/de/weather.png) | ![Live-Spielstände](bilder/de/sports.png) |
-| Wetter dort, wo du gerade bist | Live-Spielstände |
-| ![Browser wie Safari: Favoriten und Datenschutzbericht](bilder/de/browser.png) | ![Bildschirmtastatur mit Wortvorschlägen](bilder/de/keyboard.png) |
-| Browser wie Safari: Favoriten, Datenschutzbericht, Werbeblocker | Bildschirmtastatur mit Wortvorschlägen |
-| ![Einstellungen im Design von iOS 27](bilder/de/settings.png) | ![App CabPlay Ultra: Kombiinstrument mit Live-Vorschau](bilder/de/ultra.png) |
-| Einstellungen im Design von iOS 27, Widgets mit eigener Zeile | App CabPlay Ultra: Kombiinstrument mit Live-Vorschau |
+<p align="center"><img src="bilder/de/fahrt.gif" alt="Durch Amsterdam bis aufs Firmengelände: Spurempfehlung, Abbiegung für Abbiegung" width="800"><br><sub>Durch Amsterdam bis aufs Firmengelände: Spurempfehlung, Abbiegung für Abbiegung</sub></p>
+
+<p align="center">
+<img src="bilder/de/nav-light.webp" alt="Spurempfehlung und was sich an der Grenze ändert" width="49%">
+<img src="bilder/de/apple-dark.webp" alt="Im Stil von Apple Karten" width="49%">
+<br><sub>Spurempfehlung und was sich an der Grenze ändert &nbsp;·&nbsp; Im Stil von Apple Karten</sub>
+</p>
+
+<p align="center">
+<img src="bilder/de/routes.webp" alt="Bis zu drei Routen zur Auswahl" width="49%">
+<img src="bilder/de/search.webp" alt="Zielsuche im Stil von Google Maps" width="49%">
+<br><sub>Bis zu drei Routen zur Auswahl &nbsp;·&nbsp; Zielsuche im Stil von Google Maps</sub>
+</p>
 
 ## CabPlay Ultra im Kombiinstrument
 
-<p align="center"><img src="bilder/kombi-cockpit.jpg" alt="Fahrassistenz im Kombiinstrument eines Volvo FH, daneben CabPlay auf dem Navi-Display" width="900"><br><sub>Im Spiel: Fahrassistenz im Kombiinstrument, CabPlay auf dem Navi-Display</sub></p>
+<p align="center"><img src="bilder/kombi-cockpit.webp" alt="Im Spiel: Fahrassistenz im Kombiinstrument, CabPlay auf dem Navi-Display" width="900"><br><sub>Im Spiel: Fahrassistenz im Kombiinstrument, CabPlay auf dem Navi-Display</sub></p>
 
-Mit CabPlay Ultra übernimmt CabPlay auf Wunsch auch das digitale Kombiinstrument hinter dem Lenkrad. Die **Fahrassistenz** zeigt die Straße vor dir aus der Karte deines Spiels – mit Spuren, Kreuzungen, Höhen und Brücken – und den Verkehr ringsum als Fahrzeugmodelle mit Bremslichtern. Die blaue Spur zeigt deinen Weg, der Abstandstempomat markiert den Vordermann, dazu Ampeln, Tempolimits und Baustellen.
+Mit CabPlay Ultra übernimmt CabPlay auch das digitale Kombiinstrument hinter dem Lenkrad. Die **Fahrassistenz** zeigt die Straße aus der Karte deines Spiels – mit Spuren, Kreuzungen, Höhen und Brücken – und den Verkehr um dich herum. Die blaue Spur zeigt deine Route, der Abstandstempomat markiert das Fahrzeug voraus.
 
-| | |
-|---|---|
-| ![Fahrassistenz: blaue Spur, Vordermann mit Abstand, Verkehr auf allen Spuren](bilder/kombi-fahrassistenz.png) | ![American Truck Simulator: gelbe Linien, US-Schilder, Meilen](bilder/kombi-ats.png) |
-| Fahrassistenz: deine Spur in Blau, der Vordermann mit Abstand | In ATS mit gelben Linien, US-Schildern und Meilen |
-| ![Design „Karte“ im Spiel](bilder/kombi-karte.jpg) | ![Fahrassistenz im Spiel](bilder/kombi-spiel.jpg) |
-| Karte mit Rundinstrumenten im Spiel | Fahrassistenz im Spiel |
-| ![Design „Musik“ mit großem Cover](bilder/kombi-musik.jpg) | ![Rundinstrumente mit Navi und Musik](bilder/kombi-rund.jpg) |
-| Musik mit großem Cover | Rundinstrumente mit Navi und Musik, Hintergrund Nachtblau |
+<p align="center"><img src="bilder/de/assistenz.gif" alt="Fahrassistenz: deine Spur in Blau, Verkehr in allen Spuren" width="800"><br><sub>Fahrassistenz: deine Spur in Blau, Verkehr in allen Spuren</sub></p>
 
-Einschalten: im CabPlay-Menü im Spiel unter **Kombiinstrument · Beta** (Trucks mit voll digitalem Kombiinstrument, z. B. Volvo FH). Neun Designs stellst du in der App unter Einstellungen › Kombiinstrument ein, die Displaytaste des Spiels (ab Werk **I**) schaltet durch die ausgewählten.
+<p align="center">
+<img src="bilder/de/kombi-rund.webp" alt="Rundinstrumente vor Bergen" width="49%">
+<img src="bilder/de/kombi-balken.webp" alt="Balken mit Straße in der Mitte" width="49%">
+<br><sub>Rundinstrumente vor Bergen &nbsp;·&nbsp; Balken mit Straße in der Mitte</sub>
+</p>
+
+<p align="center">
+<img src="bilder/de/kombi-musik.webp" alt="Musik mit großem Cover" width="49%">
+<img src="bilder/de/kombi-klassisch.webp" alt="Klassische Instrumente" width="49%">
+<br><sub>Musik mit großem Cover &nbsp;·&nbsp; Klassische Instrumente</sub>
+</p>
+
+Einschalten: im CabPlay-Menü im Spiel (Strg + F8) unter **Kombiinstrument · Beta**, für Trucks mit volldigitalem Kombiinstrument wie den Volvo FH. Es gibt neun Designs, mit der Display-Taste des Spiels (Standard: **I**) wechselst du durch deine Auswahl.
+
+<p align="center"><img src="bilder/de/ultra.webp" alt="App CabPlay Ultra: Design, Hintergrund und Farbe mit Live-Vorschau" width="640"><br><sub>App CabPlay Ultra: Design, Hintergrund und Farbe mit Live-Vorschau</sub></p>
+
+## Dashboard und Widgets
+
+<p align="center">
+<img src="bilder/de/dashboard-dark.webp" alt="Navi und Musik nebeneinander" width="49%">
+<img src="bilder/de/dashboard-light.webp" alt="Das Dashboard in Hell" width="49%">
+<br><sub>Navi und Musik nebeneinander &nbsp;·&nbsp; Das Dashboard in Hell</sub>
+</p>
+
+<p align="center">
+<img src="bilder/de/widgets.webp" alt="Widget-Seite links neben dem Dashboard" width="49%">
+<img src="bilder/de/icons.webp" alt="App-Icons in Standard, Dunkel und Klar" width="49%">
+<br><sub>Widget-Seite links neben dem Dashboard &nbsp;·&nbsp; App-Icons in Standard, Dunkel und Klar</sub>
+</p>
+
+## Unterwegs
+
+<p align="center">
+<img src="bilder/de/job.webp" alt="Auftrag mit Lieferfrist, Puffer und nächster Pause" width="49%">
+<img src="bilder/de/truck.webp" alt="Fahrzeug mit Zustand und Kontrollleuchten" width="49%">
+<br><sub>Auftrag mit Lieferfrist, Puffer und nächster Pause &nbsp;·&nbsp; Fahrzeug mit Zustand und Kontrollleuchten</sub>
+</p>
+
+<p align="center">
+<img src="bilder/de/call.webp" alt="Der Disponent ruft an" width="49%">
+<img src="bilder/de/voice.webp" alt="Sprachassistent, läuft auf deinem PC" width="49%">
+<br><sub>Der Disponent ruft an &nbsp;·&nbsp; Sprachassistent, läuft auf deinem PC</sub>
+</p>
+
+## Musik, Sport und mehr
+
+<p align="center">
+<img src="bilder/de/music.webp" alt="Spotify" width="49%">
+<img src="bilder/de/radio.webp" alt="Über 110 Radiosender" width="49%">
+<br><sub>Spotify &nbsp;·&nbsp; Über 110 Radiosender</sub>
+</p>
+
+<p align="center">
+<img src="bilder/de/sports.webp" alt="Live-Spielstände" width="49%">
+<img src="bilder/de/weather.webp" alt="Wetter dort, wo du gerade bist" width="49%">
+<br><sub>Live-Spielstände &nbsp;·&nbsp; Wetter dort, wo du gerade bist</sub>
+</p>
+
+<p align="center">
+<img src="bilder/de/browser.webp" alt="Browser wie Safari" width="49%">
+<img src="bilder/de/keyboard.webp" alt="Bildschirmtastatur mit Wortvorschlägen" width="49%">
+<br><sub>Browser wie Safari &nbsp;·&nbsp; Bildschirmtastatur mit Wortvorschlägen</sub>
+</p>
+
+## American Truck Simulator
+
+<p align="center">
+<img src="bilder/de/ats-nav.webp" alt="Meilen, US-Schilder und 12-Stunden-Uhr" width="49%">
+<img src="bilder/de/ats-dashboard.webp" alt="ATS-Dashboard bei Nacht" width="49%">
+<br><sub>Meilen, US-Schilder und 12-Stunden-Uhr &nbsp;·&nbsp; ATS-Dashboard bei Nacht</sub>
+</p>
+
+<p align="center"><img src="bilder/de/kombi-ats.webp" alt="Fahrassistenz in ATS mit gelben Linien und US-Schildern" width="640"><br><sub>Fahrassistenz in ATS mit gelben Linien und US-Schildern</sub></p>
 
 ## Hintergründe
 
-<p align="center"><img src="bilder/hintergruende.png" alt="Hintergründe „Schichten“ in acht Farben, je hell und dunkel" width="900"><br><sub>„Schichten“ in acht Farben: Blau, Lavendel, Rosé, Aqua, Grün, Gold, Silber und Abendrot</sub></p>
+<p align="center"><img src="bilder/hintergruende.webp" alt="„Schichten“ in acht Farben: Blau, Lavendel, Rosé, Aqua, Grün, Gold, Silber und Abendrot" width="900"><br><sub>„Schichten“ in acht Farben: Blau, Lavendel, Rosé, Aqua, Grün, Gold, Silber und Abendrot</sub></p>
 
-| | |
-|---|---|
-| ![Home-Bildschirm mit „Schichten Lavendel“, hell](bilder/de/wallpaper-light.png) | ![Home-Bildschirm mit „Schichten Abendrot“, dunkel](bilder/de/wallpaper-dark.png) |
-| Lavendel, helle Darstellung | Abendrot, dunkle Darstellung |
+<p align="center">
+<img src="bilder/de/wallpaper-light.webp" alt="Lavendel, hell" width="49%">
+<img src="bilder/de/wallpaper-dark.webp" alt="Abendrot, dunkel" width="49%">
+<br><sub>Lavendel, hell &nbsp;·&nbsp; Abendrot, dunkel</sub>
+</p>
 
 „Schichten“ wechselt mit Hell und Dunkel. Auswählen unter Einstellungen › Hintergrundbild – dort kannst du auch ein eigenes Bild nehmen.
 
 ## Sprachen
 
-Oberfläche, Ansagen, Bildschirmtastatur und das Menü im Spiel gibt es in zwölf Sprachen:
+<p align="center"><b>Deutsch · English · Français · Español · Português do Brasil · Polski<br>Čeština · Magyar · Türkçe · Русский · 简体中文 · 繁體中文</b></p>
 
-| Sprache | Übersetzung |
-|---|---|
-| Deutsch · English | Hauptsprachen |
-| 简体中文 · 繁體中文 (Chinesisch, vereinfacht und traditionell) | von KloseY |
-| Français · Español · Português do Brasil | mit KI übersetzt |
-| Polski · Čeština · Magyar | mit KI übersetzt |
-| Türkçe · Русский | mit KI übersetzt |
-
-Die KI-Übersetzungen hat noch kein Muttersprachler geprüft. Klingt etwas falsch? Schreib es gern als [Issue](../../issues) – jede Korrektur hilft.
+Oberfläche, Ansagen, Bildschirmtastatur und das Menü im Spiel gibt es in allen zwölf Sprachen. Klingt etwas falsch? Schreib es gern als [Issue](../../issues) – jede Korrektur hilft.
 
 ## Voraussetzungen
 
