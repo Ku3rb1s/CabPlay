@@ -7,7 +7,7 @@
 **CarPlay for your truck.**<br>
 Real navigation with lane guidance, Spotify, radio, your job and the dispatcher – right on the navigation display in the cab of **Euro Truck Simulator 2** and **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/version-v1.24.2-0a84ff)](../../releases/latest)
+[![Version](https://img.shields.io/badge/version-v1.25.0-0a84ff)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 and ATS](https://img.shields.io/badge/games-ETS2%20%7C%20ATS-34c759)
 ![Free](https://img.shields.io/badge/free-no%20account-ff9f0a)
@@ -24,6 +24,8 @@ English · [Deutsch](README.de.md)
 
 🧭 **Navigation like in a real car** – turn-by-turn directions, the right lane before every junction, signposts like "Exit right · A1 towards Linz", traffic lights with countdown and voice guidance, optionally with a natural-sounding AI voice.
 
+🔎 **Search for destinations in CabPlay** – cities, companies, fuel stations, rest stops and workshops, with favorites and up to three routes to choose from. The game's own navigation then guides you.
+
 🗺️ **A map built from your game** – made from your own game files with all your DLCs: roads with their lanes, bridges, buildings, water, forests, company yards. In the style of Google Maps or Apple Maps, light and dark – Apple Maps with the speed limit at the top right and buttons that only appear after a tap.
 
 🚘 **CabPlay Ultra in the instrument cluster** – CabPlay behind the steering wheel too: speed and revs, navigation, music or the map, and a driver assistance view with the traffic around you like in a Tesla.
@@ -38,13 +40,13 @@ English · [Deutsch](README.de.md)
 
 ✨ **In the design of iOS 27** – Liquid Glass with real light refraction at the edges, a sliding selection in every bar, menus and settings like on the iPhone, app icons in Default, Dark and Clear.
 
-🖱️ **Control it your way** – with the mouse right on the display in the cab, with steering wheel buttons, the keyboard or your phone – and you type into text fields straight from your PC keyboard. The interface comes in English, German, Polish, Turkish and Chinese (Simplified and Traditional).
+🖱️ **Control it your way** – with the mouse right on the display in the cab, with steering wheel buttons, the keyboard or your phone – and you type into text fields straight from your PC keyboard. The interface comes in twelve languages: English, German, French, Spanish, Portuguese (Brazil), Polish, Czech, Hungarian, Turkish, Russian and Chinese (Simplified and Traditional).
 
 ## Ready in 3 steps
 
 1. **[Download](../../releases/latest)**, install `CabPlay-Setup-….exe` and start CabPlay – it puts its plugin into ETS2 and ATS by itself. If a game isn't in your Steam library, just choose the game folder yourself.
 2. **Start the game** and confirm once that it may load SDK plugins.
-3. **Get in** – CabPlay appears on the navigation display. Set a destination in the game's navigation or take a job, and off you go.
+3. **Get in** – CabPlay appears on the navigation display. Search for a destination in CabPlay, set one in the game's navigation or take a job, and off you go.
 
 From then on CabPlay starts with the game and keeps itself up to date. Nothing in the game itself is changed.
 
@@ -56,6 +58,8 @@ From then on CabPlay starts with the game and keeps itself up to date. Nothing i
 |---|---|
 | ![Exit right with lane guidance – and what changes at the border](bilder/en/nav-light.png) | ![Almost there: exit right to the company yard](bilder/en/nav-dark.png) |
 | Exit right with lane guidance – and what changes at the border | Almost there: exit right to the company yard |
+| ![Up to three routes to choose from, in the style of Apple Maps](bilder/en/routes.png) | ![Destination search in the style of Google Maps](bilder/en/search.png) |
+| Up to three routes to choose from, in the style of Apple Maps | Destination search in the style of Google Maps |
 | ![Apple Maps like in the car: speed limit at the top right, buttons after a tap](bilder/en/apple-dark.png) | ![Dashboard at night](bilder/en/dashboard-dark.png) |
 | Apple Maps like in the car: speed limit at the top right, buttons after a tap | Dashboard at night: navigation and music side by side |
 | ![Widget page to the left of the dashboard: clock and weather](bilder/en/widgets.png) | ![Customize Icons: Default, Dark and Clear](bilder/en/icons.png) |
@@ -71,7 +75,7 @@ From then on CabPlay starts with the game and keeps itself up to date. Nothing i
 | ![Weather where you are](bilder/en/weather.png) | ![Live scores](bilder/en/sports.png) |
 | Weather where you are | Live scores |
 | ![Browser like Safari: favorites and privacy report](bilder/en/browser.png) | ![On-screen keyboard with word suggestions](bilder/en/keyboard.png) |
-| Browser like Safari: favorites, privacy report, ad blocker | On-screen keyboard with word suggestions, in four languages |
+| Browser like Safari: favorites, privacy report, ad blocker | On-screen keyboard with word suggestions |
 | ![Settings in the design of iOS 27](bilder/en/settings.png) | ![CabPlay Ultra app: the instrument cluster with live preview](bilder/en/ultra.png) |
 | Settings in the design of iOS 27, widgets in their own row | CabPlay Ultra app: the instrument cluster with live preview |
 
@@ -106,6 +110,7 @@ To switch it on: in the CabPlay menu in the game under **Instrument cluster · B
 <details>
 <summary><b>Navigation</b></summary>
 
+- Destination search in the maps app ("Search"): cities, companies, fuel stations, rest stops, workshops and dealers, favorites and recent destinations. CabPlay first calculates up to three routes with an estimated travel time; the one you pick goes to the game's navigation. With a job, the place becomes a stop and the job destination stays
 - The route comes from the game's navigation. CabPlay detects turns from the game's junction data – the same way the game itself turns
 - Lane guidance before every junction and exit, a marker shows which lane you're in
 - Ferries with their own "Take the ferry" announcement; direction from signposts only from signs facing your way
@@ -113,7 +118,7 @@ To switch it on: in the CabPlay menu in the game under **Instrument cluster · B
 - Traffic lights with countdown, speed limit, arrival time, rest stops along the route, notices before borders and steep grades
 - The next speed limit ahead, small next to the current sign with its distance (like Mercedes MBUX) – in the UK in mph like the signs
 - Bus lines: arrival time and distance to the next stop ("Arrival Osnabrück"), numbered stops along the route; optional stop announcements with a chime – "Next stop" when pulling away – that stay at their speaker at the back of the bus when you turn your head in the interior camera
-- Voice guidance in German, English, Polish, Turkish or Chinese – also in a different language than the interface –, with Windows voices or ten AI voices (about 400 MB, only if you want them); in Chinese with the natural AI voice Xiaoyu (about 185 MB, only if you want it). If you're already signaling for the right lane, it won't nag you
+- Voice guidance in all twelve languages – also in a different language than the interface –, with Windows voices or ten AI voices (about 400 MB, only if you want them); in Chinese with the natural AI voice Xiaoyu (about 185 MB, only if you want it). If you're already signaling for the right lane, it won't nag you
 - Optional: a warning before tight curves if you're too fast
 
 Distances for turns and lanes are the real distance on the road. The game's navigation counts in compressed game kilometers (about 1:19 in the countryside), so the numbers differ there. Remaining distance, arrival time and distances to fuel stations are converted to match the game.
@@ -163,7 +168,7 @@ CabPlay detects which game is running by itself – there's nothing to choose.
 - Units and clock as set in the game, money in dollars
 - Instead of speed cameras (ATS has none), alerts for weigh stations and toll booths
 - Radio with its own list of US stations and the ATS online radio
-- Road Trip: courier jobs by car, the Bronco and F-150 with their own display shape – when reversing, they show the game's parking camera
+- Road Trip: courier jobs by car – RAM and Dodge are recognised too, but their display shape and parking camera are not adapted yet –, the Bronco and F-150 with their own display shape – when reversing, they show the game's parking camera
 
 Wider displays, e.g. in the Freightliner Cascadia or Western Star 57X, are shown without distortion.
 
@@ -193,7 +198,7 @@ Wider displays, e.g. in the Freightliner Cascadia or Western Star 57X, are shown
 <details>
 <summary><b>Voice assistant (optional)</b></summary>
 
-Hold the Home button (or Ctrl + Alt + V) and just talk, for example "Will I make the delivery?" or "Play something by AC/DC". The language model runs entirely on your PC, costs nothing and needs no account. It's only downloaded if you ask for it in the settings (about 1.5 to 3 GB) and can be removed at any time. Without the download, CabPlay understands fixed commands like "Nearest fuel station" or "How far is it".
+Hold the Home button (or Ctrl + Alt + V) and just talk, for example "Will I make the delivery?" or "Play something by AC/DC". The language model runs entirely on your PC, costs nothing and needs no account. It's only downloaded if you ask for it in the settings (about 1.5 to 3 GB) and can be removed at any time. Without the download, CabPlay understands fixed commands like "Nearest fuel station" or "How far is it" – in English, German, French and Spanish, with the matching speech pack in Windows.
 
 </details>
 
@@ -213,7 +218,7 @@ Hold the Home button (or Ctrl + Alt + V) and just talk, for example "Will I make
 
 All shortcuts can be changed, including to steering wheel buttons.
 
-**On-screen keyboard:** English, German, Polish and Turkish (globe key), Chinese with pinyin input in Simplified and Traditional characters, special characters by pressing and holding, word suggestions, auto-correction and auto-capitalization like on the iPhone – set it up under Settings › General › Keyboard. Learned words stay on your PC.
+**On-screen keyboard:** all interface languages (globe key), Chinese with pinyin input in Simplified and Traditional characters, special characters by pressing and holding, word suggestions, auto-correction and auto-capitalization like on the iPhone – set it up under Settings › General › Keyboard. Learned words stay on your PC.
 
 **PC keyboard:** in CabPlay text fields in the truck – browser, search, settings – you type straight from your PC keyboard. Can be switched off in the CabPlay menu in the game.
 
@@ -299,6 +304,7 @@ Via Windows › Settings › Apps, in CabPlay under Settings › General › Uni
 - Sports: [OpenLigaDB](https://www.openligadb.de/) (German leagues), ESPN (other leagues, NFL), [Jolpica](https://jolpi.ca/) (Formula 1). Truck brand logos: Wikimedia Commons.
 - Radio stations: [radio-browser.info](https://www.radio-browser.info/), lyrics: [LRCLIB](https://lrclib.net/), weather: [Open-Meteo](https://open-meteo.com/) and MET Norway.
 - Voice assistant: whisper.cpp and llama.cpp (MIT), language model Qwen (Apache 2.0), Supertonic 3 voices by Supertone (OpenRAIL-M) via ONNX Runtime (MIT), Chinese voice Kokoro (Apache 2.0) via sherpa-onnx (Apache 2.0).
+- French, Spanish, Portuguese, Czech, Hungarian, Russian, Polish and Turkish were translated with AI and have not been checked by native speakers yet – corrections are welcome as an issue.
 - Chinese translation (Simplified and Traditional), pinyin input and Chinese place names: KloseY ([@782553362](https://github.com/782553362)). The pinyin dictionary comes from [pypinyin](https://github.com/mozillazg/python-pinyin) (MIT).
 - Font: [Inter](https://github.com/rsms/inter) (SIL Open Font License 1.1). Built with [Electron](https://www.electronjs.org/).
 

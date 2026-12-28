@@ -7,7 +7,7 @@
 **Dein Truck bekommt CarPlay.**<br>
 Echte Navigation mit Spurhinweisen, Spotify, Radio, Auftrag und Disponent – direkt auf dem Navi-Display im Cockpit von **Euro Truck Simulator 2** und **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/Version-v1.24.2-0a84ff)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.25.0-0a84ff)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 und ATS](https://img.shields.io/badge/Spiele-ETS2%20%7C%20ATS-34c759)
 ![Kostenlos](https://img.shields.io/badge/kostenlos-ohne%20Konto-ff9f0a)
@@ -24,6 +24,8 @@ Echte Navigation mit Spurhinweisen, Spotify, Radio, Auftrag und Disponent – di
 
 🧭 **Navigation wie im echten Auto** – Abbiegehinweise, die passende Spur vor jeder Kreuzung, Wegweiser wie „Ausfahrt rechts · A1 Richtung Linz“, Ampeln mit Restzeit und Ansagen, auf Wunsch mit natürlich klingender KI-Stimme.
 
+🔎 **Ziele in CabPlay suchen** – Städte, Firmen, Tankstellen, Rastplätze und Werkstätten, mit Favoriten und bis zu drei Routen zur Auswahl. Gefahren wird mit dem Navi des Spiels.
+
 🗺️ **Eine Karte aus deinem Spiel** – gebaut aus deinen eigenen Spieldateien, mit allen DLCs: Straßen mit ihren Spuren, Brücken, Gebäude, Wasser, Wälder, Firmengelände. Im Stil von Google Maps oder Apple Karten, hell und dunkel – Apple Karten mit Tempolimit oben rechts und Knöpfen, die erst nach einem Tipp erscheinen.
 
 🚘 **CabPlay Ultra im Kombiinstrument** – CabPlay auch hinter dem Lenkrad: Tacho und Drehzahl, Navi, Musik oder Karte, und die Fahrassistenz-Ansicht mit dem Verkehr ringsum wie in einem Tesla.
@@ -38,13 +40,13 @@ Echte Navigation mit Spurhinweisen, Spotify, Radio, Auftrag und Disponent – di
 
 ✨ **Im Design von iOS 27** – Liquid Glass mit echter Lichtbrechung an den Kanten, eine gleitende Auswahl in jeder Leiste, Menüs und Einstellungen wie auf dem iPhone, App-Icons in Standard, Dunkel und Klar.
 
-🖱️ **Bedienung, wie du willst** – mit der Maus direkt auf dem Display im Cockpit, mit Lenkrad-Tasten, per Tastatur oder vom Handy aus – in Textfelder tippst du direkt mit der Tastatur des PCs. Die Oberfläche gibt es auf Deutsch, Englisch, Polnisch, Türkisch und Chinesisch (vereinfacht und traditionell).
+🖱️ **Bedienung, wie du willst** – mit der Maus direkt auf dem Display im Cockpit, mit Lenkrad-Tasten, per Tastatur oder vom Handy aus – in Textfelder tippst du direkt mit der Tastatur des PCs. Die Oberfläche gibt es in zwölf Sprachen: Deutsch, Englisch, Französisch, Spanisch, Portugiesisch (Brasilien), Polnisch, Tschechisch, Ungarisch, Türkisch, Russisch und Chinesisch (vereinfacht und traditionell).
 
 ## In 3 Schritten startklar
 
 1. **[Herunterladen](../../releases/latest)**, `CabPlay-Setup-….exe` installieren und CabPlay starten – es legt sein Plugin selbst in ETS2 und ATS. Liegt ein Spiel nicht in deiner Steam-Bibliothek, wählst du den Spielordner einfach selbst aus.
 2. **Spiel starten** und einmal bestätigen, dass es SDK-Plugins laden darf.
-3. **Einsteigen** – CabPlay erscheint auf dem Navi-Display. Ziel im Spiel-Navi setzen oder Auftrag annehmen, los geht’s.
+3. **Einsteigen** – CabPlay erscheint auf dem Navi-Display. Ziel in CabPlay suchen, im Spiel-Navi setzen oder Auftrag annehmen, los geht’s.
 
 Ab dann startet CabPlay automatisch mit dem Spiel und hält sich selbst aktuell. Am Spiel selbst wird nichts verändert.
 
@@ -56,6 +58,8 @@ Ab dann startet CabPlay automatisch mit dem Spiel und hält sich selbst aktuell.
 |---|---|
 | ![Ausfahrt rechts mit Spurempfehlung – und was sich an der Grenze ändert](bilder/de/nav-light.png) | ![Fast da: rechts ab aufs Firmengelände](bilder/de/nav-dark.png) |
 | Ausfahrt rechts mit Spurempfehlung – und was sich an der Grenze ändert | Fast da: rechts ab aufs Firmengelände |
+| ![Bis zu drei Routen zur Auswahl, im Stil von Apple Karten](bilder/de/routes.png) | ![Zielsuche im Stil von Google Maps](bilder/de/search.png) |
+| Bis zu drei Routen zur Auswahl, im Stil von Apple Karten | Zielsuche im Stil von Google Maps |
 | ![Apple Karten wie im Auto: Tempolimit oben rechts, Knöpfe nach einem Tipp](bilder/de/apple-dark.png) | ![Dashboard bei Nacht](bilder/de/dashboard-dark.png) |
 | Apple Karten wie im Auto: Tempolimit oben rechts, Knöpfe nach einem Tipp | Dashboard bei Nacht: Navi und Musik nebeneinander |
 | ![Widget-Seite links vom Dashboard: Uhr und Wetter](bilder/de/widgets.png) | ![Symbole anpassen: Standard, Dunkel und Klar](bilder/de/icons.png) |
@@ -71,7 +75,7 @@ Ab dann startet CabPlay automatisch mit dem Spiel und hält sich selbst aktuell.
 | ![Wetter dort, wo du gerade bist](bilder/de/weather.png) | ![Live-Spielstände](bilder/de/sports.png) |
 | Wetter dort, wo du gerade bist | Live-Spielstände |
 | ![Browser wie Safari: Favoriten und Datenschutzbericht](bilder/de/browser.png) | ![Bildschirmtastatur mit Wortvorschlägen](bilder/de/keyboard.png) |
-| Browser wie Safari: Favoriten, Datenschutzbericht, Werbeblocker | Bildschirmtastatur mit Wortvorschlägen, in vier Sprachen |
+| Browser wie Safari: Favoriten, Datenschutzbericht, Werbeblocker | Bildschirmtastatur mit Wortvorschlägen |
 | ![Einstellungen im Design von iOS 27](bilder/de/settings.png) | ![App CabPlay Ultra: Kombiinstrument mit Live-Vorschau](bilder/de/ultra.png) |
 | Einstellungen im Design von iOS 27, Widgets mit eigener Zeile | App CabPlay Ultra: Kombiinstrument mit Live-Vorschau |
 
@@ -106,6 +110,7 @@ Einschalten: im CabPlay-Menü im Spiel unter **Kombiinstrument · Beta** (Trucks
 <details>
 <summary><b>Navigation</b></summary>
 
+- Zielsuche in der Karten-App („Suchen“): Städte, Firmen, Tankstellen, Rastplätze, Werkstätten und Händler, Favoriten und zuletzt gesuchte Ziele. CabPlay berechnet vorher bis zu drei Routen mit geschätzter Fahrzeit; die gewählte geht ans Navi des Spiels. Mit Auftrag wird der Ort ein Zwischenstopp, das Auftragsziel bleibt
 - Die Route kommt aus dem Navi des Spiels. Abbiegungen erkennt CabPlay aus den Kreuzungsdaten des Spiels – so, wie das Spiel selbst abbiegt
 - Spurempfehlung vor jeder Kreuzung und Ausfahrt, ein Marker zeigt, auf welcher Spur du gerade fährst
 - Fähren mit eigener Ansage „Fähre nehmen“; Richtung vom Wegweiser nur von Schildern deiner Fahrtrichtung
@@ -113,7 +118,7 @@ Einschalten: im CabPlay-Menü im Spiel unter **Kombiinstrument · Beta** (Trucks
 - Ampeln mit Restzeit, Tempolimit, Ankunftszeit, Rastplätze entlang der Strecke, Hinweise vor Grenzen und Steigungen
 - Das nächste Tempolimit voraus, klein neben dem aktuellen Schild mit Entfernung (wie bei Mercedes MBUX) – in Großbritannien in mph wie auf den Schildern
 - Buslinien: Ankunftszeit und Strecke bis zum nächsten Halt („Ankunft Osnabrück“), nummerierte Halte an der Route; auf Wunsch Haltestellen-Durchsagen mit Gong – „Nächster Halt“ beim Losfahren –, die in der Innenkamera beim Kopfdrehen an ihrem Lautsprecher hinten im Bus bleiben
-- Ansagen auf Deutsch, Englisch, Polnisch, Türkisch oder Chinesisch – auch in einer anderen Sprache als die Oberfläche –, mit Windows-Stimmen oder zehn KI-Stimmen (etwa 400 MB, nur auf Wunsch); auf Chinesisch mit der natürlichen KI-Stimme Xiaoyu (etwa 185 MB, nur auf Wunsch). Wer schon zur richtigen Spur blinkt, wird nicht unnötig ermahnt
+- Ansagen in allen zwölf Sprachen – auch in einer anderen Sprache als die Oberfläche –, mit Windows-Stimmen oder zehn KI-Stimmen (etwa 400 MB, nur auf Wunsch); auf Chinesisch mit der natürlichen KI-Stimme Xiaoyu (etwa 185 MB, nur auf Wunsch). Wer schon zur richtigen Spur blinkt, wird nicht unnötig ermahnt
 - Optional: Warnung vor engen Kurven, wenn du zu schnell bist
 
 Die Entfernungen bei Abbiegungen und Spuren sind die echte Strecke auf der Straße. Das Navi des Spiels rechnet in gestauchten Spielkilometern (auf dem Land etwa 1:19), deshalb weichen die Zahlen dort voneinander ab. Restkilometer, Ankunftszeit und Abstände zu Tankstellen rechnet CabPlay passend zum Spiel.
@@ -163,7 +168,7 @@ CabPlay erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwählen
 - Einheiten und Uhr wie im Spiel eingestellt, Geld in Dollar
 - Statt Blitzern (gibt es in ATS nicht) Warnungen vor Waagen und Mautstellen
 - Radio mit eigener Liste US-Sender und dem Online-Radio aus ATS
-- Road Trip: Kurieraufträge mit dem Auto, Bronco und F-150 mit ihrem eigenen Display-Format – im Rückwärtsgang zeigen sie die Parkkamera des Spiels
+- Road Trip: Kurieraufträge mit dem Auto – auch RAM und Dodge werden erkannt, Displayformat und Parkkamera sind dort noch nicht angepasst –, Bronco und F-150 mit ihrem eigenen Display-Format – im Rückwärtsgang zeigen sie die Parkkamera des Spiels
 
 Breitere Displays, etwa im Freightliner Cascadia oder Western Star 57X, zeigt CabPlay unverzerrt.
 
@@ -193,7 +198,7 @@ Breitere Displays, etwa im Freightliner Cascadia oder Western Star 57X, zeigt Ca
 <details>
 <summary><b>Sprachassistent (optional)</b></summary>
 
-Home-Knopf gedrückt halten (oder Strg + Alt + V) und einfach reden, zum Beispiel „Schaffe ich die Lieferung noch?“ oder „Spiel was von AC/DC“. Das Sprachmodell läuft komplett auf deinem PC, kostet nichts und braucht kein Konto. Es wird nur geladen, wenn du es in den Einstellungen anforderst (etwa 1,5 bis 3 GB), und lässt sich jederzeit wieder entfernen. Ohne den Download versteht CabPlay feste Befehle wie „Nächste Tankstelle“ oder „Wie weit noch“.
+Home-Knopf gedrückt halten (oder Strg + Alt + V) und einfach reden, zum Beispiel „Schaffe ich die Lieferung noch?“ oder „Spiel was von AC/DC“. Das Sprachmodell läuft komplett auf deinem PC, kostet nichts und braucht kein Konto. Es wird nur geladen, wenn du es in den Einstellungen anforderst (etwa 1,5 bis 3 GB), und lässt sich jederzeit wieder entfernen. Ohne den Download versteht CabPlay feste Befehle wie „Nächste Tankstelle“ oder „Wie weit noch“ – auf Deutsch, Englisch, Französisch und Spanisch, mit dem passenden Sprachpaket in Windows.
 
 </details>
 
@@ -213,7 +218,7 @@ Home-Knopf gedrückt halten (oder Strg + Alt + V) und einfach reden, zum Beispie
 
 Alle Kürzel lassen sich ändern, auch auf Lenkrad-Tasten.
 
-**Bildschirmtastatur:** Deutsch, Englisch, Polnisch und Türkisch (Weltkugel-Taste), Chinesisch mit Pinyin-Eingabe in Kurz- und Langzeichen, Sonderzeichen durch Gedrückthalten, Wortvorschläge, Autokorrektur und Großschreibung am Satzanfang wie beim iPhone – einstellbar unter Einstellungen › Allgemein › Tastatur. Gelernte Wörter bleiben auf deinem PC.
+**Bildschirmtastatur:** alle Sprachen der Oberfläche (Weltkugel-Taste), Chinesisch mit Pinyin-Eingabe in Kurz- und Langzeichen, Sonderzeichen durch Gedrückthalten, Wortvorschläge, Autokorrektur und Großschreibung am Satzanfang wie beim iPhone – einstellbar unter Einstellungen › Allgemein › Tastatur. Gelernte Wörter bleiben auf deinem PC.
 
 **PC-Tastatur:** In Textfelder von CabPlay im Truck – Browser, Suche, Einstellungen – tippst du direkt mit der Tastatur des PCs. Abschaltbar im CabPlay-Menü im Spiel.
 
@@ -299,6 +304,7 @@ Einmal `CabPlay-Setup` aus den [Releases](../../releases/latest) von Hand instal
 - Sport: [OpenLigaDB](https://www.openligadb.de/) (deutsche Ligen), ESPN (weitere Ligen, NFL), [Jolpica](https://jolpi.ca/) (Formel 1). Markenlogos der Trucks: Wikimedia Commons.
 - Radiosender: [radio-browser.info](https://www.radio-browser.info/), Songtexte: [LRCLIB](https://lrclib.net/), Wetter: [Open-Meteo](https://open-meteo.com/) und MET Norway.
 - Sprachassistent: whisper.cpp und llama.cpp (MIT), Sprachmodell Qwen (Apache 2.0), Stimmen Supertonic 3 von Supertone (OpenRAIL-M) über ONNX Runtime (MIT), chinesische Stimme Kokoro (Apache 2.0) über sherpa-onnx (Apache 2.0).
+- Französisch, Spanisch, Portugiesisch, Tschechisch, Ungarisch, Russisch, Polnisch und Türkisch sind mit KI übersetzt und noch nicht von Muttersprachlern geprüft – Korrekturen gern als Issue.
 - Chinesische Übersetzung (vereinfacht und traditionell), Pinyin-Eingabe und chinesische Ortsnamen: KloseY ([@782553362](https://github.com/782553362)). Das Pinyin-Wörterbuch stammt aus [pypinyin](https://github.com/mozillazg/python-pinyin) (MIT).
 - Schrift: [Inter](https://github.com/rsms/inter) (SIL Open Font License 1.1). Gebaut mit [Electron](https://www.electronjs.org/).
 

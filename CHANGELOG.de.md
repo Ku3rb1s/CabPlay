@@ -4,6 +4,19 @@
 
 Alle Versionen von CabPlay (bis 1.12: ETS2 CarPlay). Die aktuelle Version gibt es unter [Releases](../../releases/latest).
 
+## 1.25.0 (28.12.2026)
+
+- **Ziele direkt in CabPlay suchen**: In der Karten-App gibt es jetzt „Suchen“ – Städte, Firmen, Tankstellen, Rastplätze, Werkstätten und Händler, dazu Favoriten und zuletzt gesuchte Ziele. Vor dem Start siehst du bis zu drei Routen mit Fahrzeit, Entfernung und Straßen und wählst eine aus; gefahren wird sie mit dem Navi des Spiels. Mit Auftrag kommt der Ort als Zwischenstopp dazu, dein Auftragsziel bleibt. Im Stil von Apple Karten oder Google Maps, je nach Einstellung.
+- **Sechs neue Sprachen**: Französisch, Spanisch, brasilianisches Portugiesisch, Tschechisch, Ungarisch und Russisch – Oberfläche, Ansagen, Bildschirmtastatur und Menü im Spiel. Feste Sprachbefehle gehen jetzt auch auf Französisch und Spanisch, wenn das Sprachpaket in Windows installiert ist. Die neuen Übersetzungen hat noch kein Muttersprachler geprüft – falsche oder holprige Texte gern als Issue melden. Polnisch und Türkisch sind überarbeitet.
+- **Neue Hintergründe**: „Schichten“ in acht Farben, jeweils hell und dunkel.
+- **Apps überarbeitet**: Fahrzeug, Auftrag, Fahrtenbuch, Blitzer, Wetter und CabPlay Ultra sind übersichtlicher, Schrift und Farben besser lesbar – hell wie dunkel. Glasränder leuchten dezenter, Apps öffnen sich aus ihrem Symbol.
+- **Routenlinie auf der richtigen Spur**: Auf einfachen Straßen liegt die blaue Linie jetzt auf deiner Fahrbahnseite statt in der Mitte, in Großbritannien links. Kreuzungen und breite US-Highways laufen sauber durch.
+- **Richtige Straßennummern**: Tankstellen und Rastplätze zeigen die Nummer der Straße, an der sie wirklich liegen. Lässt sich keine sicher zuordnen, steht dort keine.
+- **Road Trip**: CabPlay erkennt Autos jetzt über die Spieldateien, auch RAM und Dodge. Displayformat und Parkkamera sind für diese beiden noch nicht angepasst – wer das DLC hat, hilft mit einem Issue samt `cabplay.log` weiter.
+- **Absturz mit TMRealWalk behoben**: Zusammen mit anderen Plugins, die sich ins Bild des Spiels einklinken, konnte das Spiel kurz nach dem Start abstürzen (Issue #20).
+- **CabPlay Ultra**: Der kurze Hänger beim ersten Öffnen der App ist weg.
+- **Kleinere Fehler**: Seitenpunkte liegen nicht mehr doppelt oder über der Ankunftsleiste, die Zurück-Taste schließt auch Melden und Ton, Kartenknöpfe sind mit Lenkrad-Tasten erreichbar. Logdateien sind komplett auf Englisch.
+
 ## 1.24.2 (12.12.2026)
 
 - **Rückwärtsgang im Kombiinstrument**: In der Draufsicht beim Rückwärtsfahren fehlte die obere Hälfte des Bodens – Straße und Gelände liefen in der Bildmitte ins Schwarze aus. Jetzt ist der Boden überall gleichmäßig.

@@ -4,6 +4,19 @@ English · [Deutsch](CHANGELOG.de.md)
 
 All versions of CabPlay (up to 1.12: ETS2 CarPlay). Get the current version from [Releases](../../releases/latest).
 
+## 1.25.0 (2026-12-28)
+
+- **Search for destinations in CabPlay**: the maps app now has "Search" – cities, companies, fuel stations, rest stops, workshops and dealers, plus favorites and recent destinations. Before you start, you see up to three routes with travel time, distance and roads and pick one; the game's own navigation then guides you along it. With a job, the place is added as a stop and your job destination stays. In the style of Apple Maps or Google Maps, depending on your setting.
+- **Six new languages**: French, Spanish, Brazilian Portuguese, Czech, Hungarian and Russian – interface, voice guidance, on-screen keyboard and the menu in the game. Fixed voice commands now also work in French and Spanish if the speech pack is installed in Windows. No native speaker has checked the new translations yet – please report wrong or clumsy texts as an issue. Polish and Turkish have been revised.
+- **New wallpapers**: "Layers" in eight colours, each in light and dark.
+- **Reworked apps**: Vehicle, Job, Logbook, Speed cameras, Weather and CabPlay Ultra are clearer, with text and colours that are easier to read in light and dark. Glass edges glow less, and apps open out of their icon.
+- **Route line in the right lane**: on simple roads the blue line now runs on your side of the road instead of the middle – on the left in the UK. Junctions and wide US highways are drawn cleanly.
+- **Correct road numbers**: fuel stations and rest stops show the number of the road they are really on. If none can be assigned reliably, none is shown.
+- **Road Trip**: CabPlay now recognises cars from the game files, including RAM and Dodge. Display shape and parking camera are not adapted for these two yet – if you own the DLC, an issue with your `cabplay.log` helps.
+- **Crash with TMRealWalk fixed**: together with other plugins that hook into the game's picture, the game could crash shortly after the start (issue #20).
+- **CabPlay Ultra**: the short freeze when opening the app for the first time is gone.
+- **Smaller fixes**: page dots no longer appear twice or on top of the arrival bar, the back button also closes Report and Sound, and map buttons can be reached with steering wheel buttons. Log files are entirely in English.
+
 ## 1.24.2 (2026-12-12)
 
 - **Reverse gear in the instrument cluster**: in the top-down view while reversing, the upper half of the ground was missing – road and terrain faded to black in the middle of the picture. Now the ground is even everywhere.
